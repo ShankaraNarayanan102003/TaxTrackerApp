@@ -1,0 +1,46 @@
+export const VALIDATION_MESSAGES = {
+  USER_NAME_REQUIRED: "Name is required",
+  USER_NAME_INVALID: "Name must contain only alphabets and single spaces",
+  USER_EMAIL_REQUIRED: "Email is required",
+  USER_EMAIL_INVALID: "Enter a valid email address",
+  USER_PASSWORD_REQUIRED: "Password is required",
+  USER_PASSWORD_INVALID: "Password must have uppercase, lowercase, digit, special character and length 7–20",
+  USER_CONFIRM_PASSWORD_REQUIRED: "Password and previous password must match",
+  USER_PHONE_REQUIRED: "Mobile number is required",
+  USER_PHONE_INVALID: "Mobile number must be 10 digits and starts with 6/7/8/9",
+  USER_GENDER_REQUIRED: "Gender is required",
+  USER_ID_REQUIRED: "User ID is required",
+  USER_ADDRESS_REQUIRED: "Address is required",
+
+  ADDRESS_LINE1_REQUIRED: "Address line 1 is required",
+  ADDRESS_CITY_REQUIRED: "City is required",
+  ADDRESS_STATE_REQUIRED: "State is required",
+  ADDRESS_COUNTRY_REQUIRED: "Country is required",
+  ADDRESS_TYPE_REQUIRED: "Address type is required",
+  ADDRESS_PINCODE_REQUIRED: "Pincode is required",
+  ADDRESS_PINCODE_INVALID: "Pincode must be exactly 6 digits",
+
+  FORM_ORG_REQUIRED: "Organization name is required",
+  FORM_FY_REQUIRED: "Financial year is required",
+  FORM_FY_INVALID: "Financial year format must be YYYY-YYYY",
+  FORM_STATUS_REQUIRED: "Form status is required",
+  FORM_ID_REQUIRED: "Form90C ID is required",
+  FORM_PHONE_REQUIRED: "Phone Number is required",
+
+  TX_DATE_REQUIRED: "Transaction date is required",
+  TX_AMOUNT_REQUIRED: "Amount is required",
+  TX_AMOUNT_INVALID: "Amount must be greater than zero",
+  TX_TAX_REQUIRED: "Tax amount is required",
+  TX_TAX_INVALID: "Tax amount cannot be negative",
+  TX_TYPE_REQUIRED: "Transaction type is required",
+  TX_ORG_REQUIRED: "Organization name is required",
+
+  DOC_TYPE_REQUIRED: "Document type is required",
+  DOC_FILENAME_REQUIRED: "File name is required",
+  DOC_FILETYPE_REQUIRED: "File type is required",
+  DOC_FILESIZE_REQUIRED: "File size is required",
+  
+  FILE_SIZE_ERROR: "File size exceeds 2MB limit",
+  FILE_TYPE_ERROR: "Only PDF and JPG formats are allowed",
+  REQUIRED: "This field is required"
+};
