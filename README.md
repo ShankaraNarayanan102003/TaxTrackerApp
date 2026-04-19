@@ -3,10 +3,15 @@
 TaxTracker is a high-performance, secure, and aesthetically pleasing web-based platform designed to streamline tax filing and financial management for individual taxpayers. Built with a focus on modern UI/UX principles (Glassmorphism) and robust data validation, it simplifies the complex process of tracking transactions and submitting Form 9C.
 
 ●	Designed and developed RESTful APIs for user authentication and transaction management
+
 ●	Implemented secure session handling with inactivity-based auto logout
+
 ●	Built validation logic to ensure data accuracy and reliable request handling
+
 ●	Developed workflows for Form 90C tax filing (draft and submission)
+
 ●	Tested APIs using Postman, ensuring consistent and correct request-response behavior
+
 ●	Integrated Base64-based document upload handling
 
 Prerequisites
